@@ -142,7 +142,7 @@ function createPalindromeTestCard({id, text, expectedReturn}){
         <td class="expected_return">${expectedReturn}</td>
         <td class="return">${retorno}</td>
         <td class="result">${isExpectedReturn ? "✅" : "❌"}</td>
-    </tr>`;
+    </tr>`; 
     return template;
 }
 function testPalindromos(){
